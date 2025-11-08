@@ -8,6 +8,7 @@ import { useTracker } from '@/hooks/useTracker';
 import { useGoals } from '@/hooks/useGoals';
 import { useInMemoryStorage } from '@/hooks/useInMemoryStorage';
 
+// Main dashboard page for hydration tracking
 export default function DashboardPage() {
   const { isConnected, provider, chainId, signer, account } = useWallet();
   const [amount, setAmount] = useState('');
