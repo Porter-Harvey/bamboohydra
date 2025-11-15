@@ -4,6 +4,7 @@ import { createContext, useContext, useEffect, useState, ReactNode, useCallback 
 import { ethers } from 'ethers';
 import { STORAGE_KEYS, LOCAL_CHAIN_ID, SEPOLIA_CHAIN_ID } from '@/fhevm/internal/constants';
 
+// Wallet context for managing Ethereum wallet connections
 interface WalletContextValue {
   account: string | null;
   chainId: number | null;
