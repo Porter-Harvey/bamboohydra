@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useWallet } from '@/hooks/useWallet';
 import { NETWORK_NAMES } from '@/fhevm/internal/constants';
 
+// Navigation component with wallet connection status
 export default function Navigation() {
   const { account, chainId, isConnected, disconnect } = useWallet();
 
