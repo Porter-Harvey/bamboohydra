@@ -2,6 +2,7 @@ import { ethers } from 'ethers';
 import { LOCAL_CHAIN_ID } from './constants';
 import type { FhevmInstance } from '../fhevmTypes';
 
+// Get chain ID from various provider types
 async function getChainId(provider: ethers.Eip1193Provider | string): Promise<number> {
   if (typeof provider === 'string') {
     const rpc = new ethers.JsonRpcProvider(provider);
