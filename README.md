@@ -31,7 +31,7 @@ BambooHydra is a fully homomorphic encryption (FHE) enabled dApp for tracking da
 
 ## Tech Stack
 
-- **Smart Contracts**: Solidity 0.8.27 with FHEVM
+- **Smart Contracts**: Solidity 0.8.24 with FHEVM
 - **Frontend**: Next.js 15, React 19, TypeScript
 - **Styling**: Tailwind CSS
 - **Wallet**: MetaMask with EIP-6963 support
